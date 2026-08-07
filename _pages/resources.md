@@ -32,6 +32,26 @@ conda install -c conda-forge pdemtools
 
 A software paper [has been published](https://joss.theoj.org/papers/2a10e67d2709a6cfb672538b4a21726e) in the Journal of Open Source Software, documentation [is available online](http://pdemtools.rtfd.io), and the package is in active use by a number of research groups for data management and scientific analysis. I am happy to be contacted with any queries regarding its use.
 
+### Glacier Strain Tools
+
+[![Conda Forge](https://anaconda.org/conda-forge/glacier-strain-tools/badges/version.svg)](https://anaconda.org/conda-forge/glacier-strain-tools) [![Documentation Status](https://readthedocs.org/projects/glacier-strain-tools/badge/?version=latest)](https://glacier-strain-tools.readthedocs.io/en/latest/?badge=latest) 
+
+[Glacier strain tools](https://glacier-strain-tools.readthedocs.io) is a Python package for deriving surface-parallel strain rates from glacier velocity fields (e.g. ITS_LIVE, MEaSUREs, PROMICE, etc.). Functionality includes:
+
+ - Logarithmic and nominal strain-rate calculations
+ - Principal, longitudinal, transverse, shear, and effective strain rates
+ - Strain-rate uncertainty estimates
+ - Deviatoric and Cauchy stress conversion from strain rates
+
+It can be installed via `conda` or `mamba`:
+
+```bash
+conda install -c conda-forge glacier-strain-tools
+```
+
+Documentation [is available online](http://glacier-strain-tools.rtfd.io), and I am happy to be contacted with queries and recommendations.
+
+
 ### crevDEM
 
 ![image-right](/assets/images/softwaredata/crevdem-sample.jpg){: .align-right width="350px"}
