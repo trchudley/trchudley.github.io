@@ -20,7 +20,7 @@ This advice comes with the following caveats:
  - It is written from the perspective of an early career academic. I have the disadvantage of not having experienced/sat on hiring committees, but the advantage of having recently experienced the interview process across a number of different UK institutions – and, in the process, ingested a huge amount of advice from a wide range of very helpful mentors. I hope that you can get “top-down” advice from a variety of official sources, but that my experience here will be a relatively unique take.
 
  
-### Finding Jobs
+## Finding Jobs
 
 In the UK, finding appropriate jobs to apply for tends to be a waiting game – unlike other systems (e.g, the US, where a lot of generic online advice might originate), it is unlikely you will be applying to lots and lots of different, very broadly defined, roles within a single hiring ‘season’. Instead, you will likely be seeing quite specifically defined roles emerge sporadically through the year, a few of which you may feel you are well-suited for.
 
