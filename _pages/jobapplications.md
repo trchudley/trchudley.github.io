@@ -4,6 +4,8 @@ classes: wide
 title: "Job Applications"
 permalink: /jobapplications/
 author_profile: true
+toc: true
+toc_sticky: true
 ---
 
 
