@@ -1,6 +1,6 @@
 ---
 layout: single
-classes: wide
+# classes: wide
 title: "Job Applications"
 permalink: /jobapplications/
 author_profile: true
@@ -230,7 +230,9 @@ You may also be invited for dinner with people from the department as well as ot
 
 Successful candidates generally hear back relatively quickly in the days after the interview. However, it’s best to not get caught up worrying if you don’t hear anything. There’s plenty of boring administrative reasons you might not hear back straight away: no news is neither good news or bad news, it is simply no news. 
 
- ## If you don’t get the job (_statistically the most likely outcome_):
+ ## If you don’t get the job
+ 
+ __(This is statistically the most likely outcome by far, so don't feel bad)__
 
 Try not to get too caught up in making up reasons why you didn’t get the job. I have heard several frustrated friends/colleagues express conspiratorial reasons to make themselves feel better, and often different candidates express mutually exclusive “obvious” reasonings!
 
@@ -243,7 +245,7 @@ Don’t take that example as gospel, but just as a parable showing that, so long
 
 There is often an opportunity to receive / ask for feedback. Definitely do this. This could be written feedback or – occasionally – a short video call with someone on the hiring committee, which might seem intimidating but is an excellent source of advice! As above, don’t get caught up in a conspiracy:  take any feedback you get at face value and in good faith.
 
-## If you get the job:
+## If you get the job
 
 Congratulations! You will likely be given the offer via a phone call from the department’s Head of Department/School, where the basic terms will be laid down (salary, start-up, start date, etc.). Accept with gratitude and say you’ll confirm on the fine points. This is where there may be an opportunity, to negotiate. It is recommended you are able to chat with a senior mentor/colleague at your home institution at this point (ideally someone with Head of Department/School experience!). They will help identify points where you could negotiate a better deal (and if you’re lucky, the Head of Department/School in the institution that has made you an offer may subtly suggest areas where you could push for more). However, it’s worth being realistic: in the current funding environment, however, negotiation doesn’t really exist for early career academics – you’ll probably just have to take what you’re given in terms of salary, startup, etc. You might, however, have more luck with delaying a start date, if you want to finish a fellowship/contract etc.
 
