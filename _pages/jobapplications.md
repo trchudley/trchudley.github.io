@@ -230,7 +230,7 @@ You may also be invited for dinner with people from the department as well as ot
 
 Successful candidates generally hear back relatively quickly in the days after the interview. However, it’s best to not get caught up worrying if you don’t hear anything. There’s plenty of boring administrative reasons you might not hear back straight away: no news is neither good news or bad news, it is simply no news. 
 
- ## If you don’t get the job
+## If you don’t get the job
  
  __(This is statistically the most likely outcome by far, so don't feel bad)__
 
