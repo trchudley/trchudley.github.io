@@ -8,6 +8,7 @@ toc: true
 toc_sticky: true
 ---
 
+## Introduction and Caveats
 
 The following aims to be a brief, practical guide to the typical UK academic hiring process, written informally for my colleagues, collaborators, and friends. 
 
@@ -19,7 +20,7 @@ This advice comes with the following caveats:
  - It is written from the perspective of an early career academic. I have the disadvantage of not having experienced/sat on hiring committees, but the advantage of having recently experienced the interview process across a number of different UK institutions – and, in the process, ingested a huge amount of advice from a wide range of very helpful mentors. I hope that you can get “top-down” advice from a variety of official sources, but that my experience here will be a relatively unique take.
 
  
-# Finding Jobs
+### Finding Jobs
 
 In the UK, finding appropriate jobs to apply for tends to be a waiting game – unlike other systems (e.g, the US, where a lot of generic online advice might originate), it is unlikely you will be applying to lots and lots of different, very broadly defined, roles within a single hiring ‘season’. Instead, you will likely be seeing quite specifically defined roles emerge sporadically through the year, a few of which you may feel you are well-suited for.
 
@@ -31,7 +32,7 @@ The best thing you can do is to make sure you are in a good position to see all 
  - Some disciplinary ECR groups maintain their own records of job postings – for example, for Physical Geographers, the Earth Science Women’s Network tries to keep a live record of relevant global jobs in any given academic year (this has a US slant but does try globally). https://eswnonline.org/online/earth-and-environmental-science-jobs/ 
 
  
-# Application Materials
+## Application Materials
 
 At the most arduous, a full UK academic application will ask for a cover letter, CV, research statement, teaching statement, DEI statement, and Letters of Support.
 
@@ -40,7 +41,7 @@ Increasingly, things are being chopped and changed and it is unlikely you will h
 A key piece of advice is to try and __draw on as many sources of help/examples as possible__, not just this source! Ask colleagues who have been successful in recently getting jobs/interviews if they would be willing to share their application material. Being able to see as wide a range of examples as possible will allow you identify the approaches that appeal to you and how you present yourself.
 
 
-## Cover Letter
+### Cover Letter
 
 A typical cover letter for a research & teaching position may look quite rote, and have the following paragraphs:
 
@@ -59,7 +60,7 @@ You should be making sure that your application material – and in particular t
 Increasingly, some Universities are forgoing a traditional cover letter entirely, and simply ask you to make a paragraph-by-paragraph response to each of the desired/essential criteria. Some of our peers have done this even when not asked for, and just submitted a paragraph-by-paragraph response to the essential/desired criteria as the cover letter document. It’s a bold approach, and I don’t yet have enough data to determine whether this method is a good idea or not.
 
  
-## CV
+### CV
 
 Unless otherwise specified, don’t be afraid to go for an ‘academic’ style CV with no limit on page count (i.e. don’t try and squeeze things into two pages). Try and sensibly group the headings to best advertise your expertise and match the requested criteria. Some to consider include:
 
@@ -78,7 +79,7 @@ Unless otherwise specified, don’t be afraid to go for an ‘academic’ style 
  - Reviewer Activity
 
 
-## Research Statement
+### Research Statement
 
 There are many ways to write a long-form statement, but a two-page research statement might include the following:
 
@@ -88,7 +89,7 @@ There are many ways to write a long-form statement, but a two-page research stat
  - You may also loosely identify members of the department that may be interested in specific strands of your work, highlighting the potential for collaboration (but don’t be too specific – you don’t know who is just about to retire, or is fully at capacity, etc.). You should aim to make it clear how you complement and extend the existing research in the department: you don’t want to replicate what is already there, but you shouldn’t be entirely unrelated to anything going on either!
 
 
-## Teaching Statement
+### Teaching Statement
 
 Once again, teaching statements can be approached in many ways. An example of what you might want to include in a two-page statement:
 
@@ -99,7 +100,7 @@ Once again, teaching statements can be approached in many ways. An example of wh
  - Another section PGR (or UG research) supervision – what sort of student supervision have you done to date, and how will you build an open and welcoming research group?
 
 
-## DEI Statement
+### DEI Statement
 
 A DEI statement is also increasingly uncommon, and instead DEI themes may be looked more broadly across your existing material – so even if it doesn’t exist as a requirement, you should still consider the points below.
 
@@ -112,17 +113,17 @@ Some items for a DEI statement might include the following:
  - How would you integrate DEI perspectives into the departmental/research group culture? (training? Accounting for needs in your group? Code of practices?)
 
 
-## Letters of Support
+### Letters of Support
 
 This isn’t so much a problem for you as for your referees – but the important thing is to start the conversations early so that your referees are not blindsided by requests coming in late! Make contact with them as you begin to look for jobs asking whether they would be willing to write for you, make contact with them as you identify a job and state the deadline (in most cases, they will be asked after submission), and make contact when you have submitted. If it is made clear at what point in the process they will be asked for the letter, let them know as soon as you find out.
 
 
-# The Interview Process
+## The Interview Process
 
 If you get an invite to interview, congratulations! Traditionally, an academic interview is a one- or two-day process where the key points are (i) a research (and/or teaching) talk and (ii) a panel interview. Around this, you may have tours of the department, informal chats with senior staff, or group dinners – but in general, it will be explicit that only the talk and interview are the things being assessed. Not that you shouldn’t be on your best behaviour throughout!
 
  
-## Research (and/or Teaching) Talk
+### Research (and/or Teaching) Talk
 
 Once again, the best advice here is to be able to see as many other examples as possible. This can include asking friends/colleagues for their powerpoints, but also going along to job interview talks in the department to see how others do it!
 
@@ -145,7 +146,7 @@ Some idea of a structure for a mixed-mode talk (you might see parallels with the
    - Anything else – impact across academia, policy, and industry; outreach; DEI; etc. – anything where you are particularly strong and have things worth highlighting.
 
  
-## Panel Interview
+### Panel Interview
 
 The panel will likely consist of a few senior members of academic staff (head of department, head of teaching, head of research, etc.), a couple academic staff close to the discipline, and possibly an ‘external’ academic/administrative person from outside the department to ensure broad consistency across the university.
 
@@ -215,7 +216,7 @@ __Standard closing questions__
  - What support would you need to establish yourself in the role? (startup, lab support, technical, etc.)
  - Any questions for us? (have a somewhat interesting/specific one or two ready that shows you have engaged with the public-facing information and have further interests on them: e.g. role of interdisciplinary institutions, interest in particularly unique parts of taught course, etc.)
 
-## Anything Else
+### Anything Else
 
 As mentioned above, some Universities will arrange meetings with specific staff members, such as the head of department, research, and/or teaching. This is generally not assessed, but a good opportunity to have a dialogue and find out more about good alignments between your specific interests and capabilities. If these take place before your interview (usually the case), then you can farm this material back into your presentation or panel interview!
 
@@ -226,11 +227,11 @@ All candidates are being interviewed on the same day, so you may – intentional
 You may also be invited for dinner with people from the department as well as other candidates, but this is increasingly uncommon. It has the perception of stressing out candidates and making them feel like they are competing over dinner. (of course, the alternative – having a quiet dinner on your own in a strange city on an otherwise busy and stressful day – feels equally weird!).
 
  
-# The Aftermath
+## The Aftermath
 
 Successful candidates generally hear back relatively quickly in the days after the interview. However, it’s best to not get caught up worrying if you don’t hear anything. There’s plenty of boring administrative reasons you might not hear back straight away: no news is neither good news or bad news, it is simply no news. 
 
-## If you don’t get the job
+### If you don’t get the job
  
  __(This is statistically the most likely outcome by far, so don't feel bad)__
 
@@ -245,10 +246,9 @@ Don’t take that example as gospel, but just as a parable showing that, so long
 
 There is often an opportunity to receive / ask for feedback. Definitely do this. This could be written feedback or – occasionally – a short video call with someone on the hiring committee, which might seem intimidating but is an excellent source of advice! As above, don’t get caught up in a conspiracy:  take any feedback you get at face value and in good faith.
 
-## If you get the job
+### If you get the job
 
 Congratulations! You will likely be given the offer via a phone call from the department’s Head of Department/School, where the basic terms will be laid down (salary, start-up, start date, etc.). Accept with gratitude and say you’ll confirm on the fine points. This is where there may be an opportunity, to negotiate. It is recommended you are able to chat with a senior mentor/colleague at your home institution at this point (ideally someone with Head of Department/School experience!). They will help identify points where you could negotiate a better deal (and if you’re lucky, the Head of Department/School in the institution that has made you an offer may subtly suggest areas where you could push for more). However, it’s worth being realistic: in the current funding environment, however, negotiation doesn’t really exist for early career academics – you’ll probably just have to take what you’re given in terms of salary, startup, etc. You might, however, have more luck with delaying a start date, if you want to finish a fellowship/contract etc.
 
- 
 
 [^1]: ‘Flexibility’ is a nebulous term here. By this, I mean: how far/where are you willing to move for any potential job, and what does that mean for your personal life? More flexibility might mean a wider range of positions you could apply for – but are you willing to be far away from your family or support network? If you have a partner, how will this impact them? Would you be willing to move to another country? This is a personal decision and there is no right answer here – but I think most would recommend that you shouldn’t sacrifice your entire personal life for an academic job in the current environment! A slightly dark maxim that I nevertheless found somewhat comforting and useful when weighing these decisions: academia does not love you back, only people can do that.
