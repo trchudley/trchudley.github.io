@@ -60,18 +60,6 @@ Documentation [is available online](http://glacier-strain-tools.rtfd.io), and I 
 
 The software and explanatory notebooks are [available on GitHub](http://github.com/trchudley/crevdem).
 
-## Resources
-
-### Guide to Geospatial Python for Glaciology
-
-![image-right](/assets/images/softwaredata/geospatialpython.png){: .align-right width="250px"}
-
-[This Jupyter Book](https://trchudley.github.io/geospatial-python-glaciology/) is designed to get beginners up and running with using Python for geospatial programming tasks. It is aimed at my colleagues, students, and collaborators within glaciology, but has found use with a broader audience.
-
-### Greenland Ice Sheet Discharge Explorer
-
-[This online widget](https://trchudley.github.io/greenland-discharge-explorer/) visualises the 'living dataset' of Greenland's ice charge hosted by GEUS ([Mankoff _et al._ 2020](https://dataverse.geus.dk/dataset.xhtml?persistentId=doi:10.22008/promice/data/ice_discharge/d/v02)). Users can view time-series datasets for the whole ice sheet as well as individual regions and sectors, as well as download CSV files for their own use.
-
 ## Data
 
 ### Greenland Crevasse Map
@@ -85,3 +73,27 @@ This dataset expands the crevasse mapping technique outlined in [Chudley et al. 
 [It is available to download from Zenodo.](https://www.google.com/url?q=https%3A%2F%2Fdoi.org%2F10.5281%2Fzenodo.6779088&sa=D)
 
 It has seen use as part of large-scale physical studies of the Greenland Ice Sheet, including [Christmann et al. (2021)](https://www.google.com/url?q=https%3A%2F%2Fdoi.org%2F10.1038%2Fs43247-021-00296-3&sa=D) and [Grinsted et al. (2024)](https://www.google.com/url?q=https%3A%2F%2Fdoi.org%2F10.5194%2Ftc-18-1947-2024&sa=D).
+
+### Greenland Ice Sheet Discharge Explorer
+
+[This online widget](https://trchudley.github.io/greenland-discharge-explorer/) visualises the 'living dataset' of Greenland's ice charge hosted by GEUS ([Mankoff _et al._ 2020](https://dataverse.geus.dk/dataset.xhtml?persistentId=doi:10.22008/promice/data/ice_discharge/d/v02)). Users can view time-series datasets for the whole ice sheet as well as individual regions and sectors, as well as download CSV files for their own use.
+
+## Teaching Resources
+
+### Guide to Geospatial Python for Glaciology
+
+![image-right](/assets/images/softwaredata/geospatialpython.png){: .align-right width="250px"}
+
+[This Jupyter Book](https://trchudley.github.io/geospatial-python-glaciology/) is designed to get beginners up and running with using Python for geospatial programming tasks. It is aimed at my colleagues, students, and collaborators within glaciology, but has found use with a broader audience.
+
+### GEOGM0081: Geospatial Scientific Computing
+
+This 10-week, 20-credit MSc unit aims to give students an in-depth introduction to Python and associated tools in order to read, process, and analyse geospatial data using rigorous, open-source, and reproducable workflows. The course starts with programming fundamentals before progressing into scientific Python, geospatial vector and raster data, time-series and change analysis, cloud-based computing, and version control.
+
+[The course textbook is available here and is released under a CC-BY license](https://trchudley.github.io/geospatial-scientific-computing/).
+
+[Course feedback is available here](../assets/files/GEOGM0081%20-%20Geospatial%20Scientific%20Computing%20Student%20Feedback%20Report%20for%202026-27%20End%20of%20Unit%20Reflec.pdf).
+
+### Open-source tools for outreach, teaching and research documentation
+
+Co-developed with [Fabien Maussion](https://fabienmaussion.info) for a departmental workshop at the University of Bristol, [this online course](https://bristol-glaciology.github.io/geog-digital-tools/workshop-1/) aims to introduce users to static website generation, and offers a practical guide to using a variety of easy-to-use open-source software (e.g. Jekyll, MkDocs, and JupyterBook) to host online material such personal websites, software documentation, and teaching material.
